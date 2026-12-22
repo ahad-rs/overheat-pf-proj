@@ -32,7 +32,7 @@
 
 // a bit of float near the apex
 #define HANG_GRAV_MULT 0.5f
-#define HANG_THRESHOLD 60.0f
+#define HANG_THRESHOLD 15.4f
 #define HANG_ACCEL_MULT 1.3f
 #define HANG_SPEED_MULT 2.0f
 
