@@ -1,0 +1,798 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E9C7FDCE-D52A-8D73-7EB0-C5296AF258F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{21EB8090-0D4E-1035-B6D3-48EBA215DCB7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files">
+      <UniqueIdentifier>{BAF00917-2652-E724-AFBF-2DD71B201EE4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\audio">
+      <UniqueIdentifier>{5BB24D75-C774-81FF-1025-108C7C265ADD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\bomb">
+      <UniqueIdentifier>{69982970-55BD-78F0-7E08-5E806A8C770E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\explosion">
+      <UniqueIdentifier>{6ADAF728-D6F2-DE52-9F9F-6EEC0B7773EC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\fx">
+      <UniqueIdentifier>{07C46A2A-F3BD-937C-DC2A-2A8DC8C3F9E8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\levels">
+      <UniqueIdentifier>{74029537-6012-4108-C9CB-A526B5FA2FA1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player">
+      <UniqueIdentifier>{B6205D41-A230-0912-0BEA-6D30F718F8AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\bomb_dive">
+      <UniqueIdentifier>{0C596238-F83F-2430-A190-8A4D8D569D96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\burst">
+      <UniqueIdentifier>{B5446E89-A195-59CB-CAF9-478DB6A9EC34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\crouch">
+      <UniqueIdentifier>{091C54B9-758A-A938-BE73-64382A219FD4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\fall">
+      <UniqueIdentifier>{C41BA8F4-30FF-B634-3902-E570A5647D85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\idle">
+      <UniqueIdentifier>{A3CDA9F4-0FB1-B834-18B4-E67084167F85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\jump">
+      <UniqueIdentifier>{81A2AAF4-ED85-B934-F688-E77062EB7F85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\run">
+      <UniqueIdentifier>{FA45E6F7-E66B-B05E-CFB1-352ABB76D52A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\throw_ground">
+      <UniqueIdentifier>{670A6E90-D399-2F7B-DC95-109348A46A87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\wall_climb">
+      <UniqueIdentifier>{9B153150-07DA-2F40-D03F-600A3CC3CB75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\wall_grab">
+      <UniqueIdentifier>{101C59A5-FC02-1B9D-A553-81BA91199403}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\player\wall_slide">
+      <UniqueIdentifier>{859C5251-F160-5141-BAC6-810B264AED76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\shaders">
+      <UniqueIdentifier>{B3C78F4A-1FD5-BD30-A8BB-B91B14C889E7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\tiles">
+      <UniqueIdentifier>{EA109F76-56D3-D200-9F83-618D0B85ABDE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\tiles\tiles">
+      <UniqueIdentifier>{1A957728-8678-8668-8F7B-B4A4FBDD4CB9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\tilesarchive">
+      <UniqueIdentifier>{0C12313B-F862-1C7D-21C7-0A3F0D77AFE6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\tilesarchive\tiles">
+      <UniqueIdentifier>{BC6702C6-A8B9-D9B5-91D8-16C67DC9F29E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Windows Resource Files">
+      <UniqueIdentifier>{6B659E97-575F-C7E9-40CC-5DFA2C652D56}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\art.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\audio.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\fx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\game.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\level.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menus.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\player.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\render.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\resource_dir.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\water.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\art.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\audio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\fx.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\level.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menus.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\player.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\render.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\water.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="resources\audio\death.wav">
+      <Filter>Game Resource Files\audio</Filter>
+    </None>
+    <None Include="resources\audio\jump.wav">
+      <Filter>Game Resource Files\audio</Filter>
+    </None>
+    <None Include="resources\fx\testcolors - Copy.aseprite">
+      <Filter>Game Resource Files\fx</Filter>
+    </None>
+    <None Include="resources\fx\testcolors.aseprite">
+      <Filter>Game Resource Files\fx</Filter>
+    </None>
+    <None Include="resources\levels\01_Level_0.txt">
+      <Filter>Game Resource Files\levels</Filter>
+    </None>
+    <None Include="resources\levels\02_Level_1.txt">
+      <Filter>Game Resource Files\levels</Filter>
+    </None>
+    <None Include="resources\levels\03_Level_2.txt">
+      <Filter>Game Resource Files\levels</Filter>
+    </None>
+    <None Include="resources\levels\levels.txt">
+      <Filter>Game Resource Files\levels</Filter>
+    </None>
+    <None Include="resources\levels\world.ldtk">
+      <Filter>Game Resource Files\levels</Filter>
+    </None>
+    <None Include="resources\shaders\ghost.fs">
+      <Filter>Game Resource Files\shaders</Filter>
+    </None>
+    <None Include="resources\shaders\ripple.fs">
+      <Filter>Game Resource Files\shaders</Filter>
+    </None>
+    <None Include="resources\shaders\white.fs">
+      <Filter>Game Resource Files\shaders</Filter>
+    </None>
+    <None Include="resources\tiles\crystal.ase">
+      <Filter>Game Resource Files\tiles</Filter>
+    </None>
+    <None Include="resources\tiles\finishline.ase">
+      <Filter>Game Resource Files\tiles</Filter>
+    </None>
+    <None Include="resources\tiles\frostcrystal.aseprite">
+      <Filter>Game Resource Files\tiles</Filter>
+    </None>
+    <None Include="resources\tiles\tiles.zip">
+      <Filter>Game Resource Files\tiles</Filter>
+    </None>
+    <None Include="resources\tilesarchive\frostcrystal.aseprite">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </None>
+    <None Include="resources\tilesarchive\tiles.zip">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </None>
+    <None Include="src\icon.ico">
+      <Filter>Windows Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\application.rc">
+      <Filter>Windows Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\bomb\bombbluesmall.png">
+      <Filter>Game Resource Files\bomb</Filter>
+    </Image>
+    <Image Include="resources\bomb\bombredsmall.png">
+      <Filter>Game Resource Files\bomb</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_0.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_1.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_2.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_3.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_4.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_5.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_6.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_7.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\explosion\explosion_8.png">
+      <Filter>Game Resource Files\explosion</Filter>
+    </Image>
+    <Image Include="resources\fx\dust1.png">
+      <Filter>Game Resource Files\fx</Filter>
+    </Image>
+    <Image Include="resources\fx\dust2.png">
+      <Filter>Game Resource Files\fx</Filter>
+    </Image>
+    <Image Include="resources\fx\dust3.png">
+      <Filter>Game Resource Files\fx</Filter>
+    </Image>
+    <Image Include="resources\fx\speedring.png">
+      <Filter>Game Resource Files\fx</Filter>
+    </Image>
+    <Image Include="resources\fx\waterbubble.png">
+      <Filter>Game Resource Files\fx</Filter>
+    </Image>
+    <Image Include="resources\fx\watersplash1.png">
+      <Filter>Game Resource Files\fx</Filter>
+    </Image>
+    <Image Include="resources\fx\watersplash2.png">
+      <Filter>Game Resource Files\fx</Filter>
+    </Image>
+    <Image Include="resources\fx\watersplash3.png">
+      <Filter>Game Resource Files\fx</Filter>
+    </Image>
+    <Image Include="resources\player\bomb_dive\1.png">
+      <Filter>Game Resource Files\player\bomb_dive</Filter>
+    </Image>
+    <Image Include="resources\player\bomb_dive\2.png">
+      <Filter>Game Resource Files\player\bomb_dive</Filter>
+    </Image>
+    <Image Include="resources\player\bomb_dive\3.png">
+      <Filter>Game Resource Files\player\bomb_dive</Filter>
+    </Image>
+    <Image Include="resources\player\burst\1.png">
+      <Filter>Game Resource Files\player\burst</Filter>
+    </Image>
+    <Image Include="resources\player\burst\2.png">
+      <Filter>Game Resource Files\player\burst</Filter>
+    </Image>
+    <Image Include="resources\player\burst\3.png">
+      <Filter>Game Resource Files\player\burst</Filter>
+    </Image>
+    <Image Include="resources\player\crouch\1.png">
+      <Filter>Game Resource Files\player\crouch</Filter>
+    </Image>
+    <Image Include="resources\player\fall\1.png">
+      <Filter>Game Resource Files\player\fall</Filter>
+    </Image>
+    <Image Include="resources\player\idle\1.png">
+      <Filter>Game Resource Files\player\idle</Filter>
+    </Image>
+    <Image Include="resources\player\jump\1.png">
+      <Filter>Game Resource Files\player\jump</Filter>
+    </Image>
+    <Image Include="resources\player\jump\2.png">
+      <Filter>Game Resource Files\player\jump</Filter>
+    </Image>
+    <Image Include="resources\player\jump\3.png">
+      <Filter>Game Resource Files\player\jump</Filter>
+    </Image>
+    <Image Include="resources\player\jump\4.png">
+      <Filter>Game Resource Files\player\jump</Filter>
+    </Image>
+    <Image Include="resources\player\jump\5.png">
+      <Filter>Game Resource Files\player\jump</Filter>
+    </Image>
+    <Image Include="resources\player\jump\6.png">
+      <Filter>Game Resource Files\player\jump</Filter>
+    </Image>
+    <Image Include="resources\player\run\1.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\10.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\11.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\12.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\2.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\3.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\4.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\5.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\6.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\7.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\8.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\run\9.png">
+      <Filter>Game Resource Files\player\run</Filter>
+    </Image>
+    <Image Include="resources\player\throw_ground\1.png">
+      <Filter>Game Resource Files\player\throw_ground</Filter>
+    </Image>
+    <Image Include="resources\player\throw_ground\2.png">
+      <Filter>Game Resource Files\player\throw_ground</Filter>
+    </Image>
+    <Image Include="resources\player\throw_ground\3.png">
+      <Filter>Game Resource Files\player\throw_ground</Filter>
+    </Image>
+    <Image Include="resources\player\throw_ground\4.png">
+      <Filter>Game Resource Files\player\throw_ground</Filter>
+    </Image>
+    <Image Include="resources\player\throw_ground\5.png">
+      <Filter>Game Resource Files\player\throw_ground</Filter>
+    </Image>
+    <Image Include="resources\player\throw_ground\6.png">
+      <Filter>Game Resource Files\player\throw_ground</Filter>
+    </Image>
+    <Image Include="resources\player\wall_climb\1.png">
+      <Filter>Game Resource Files\player\wall_climb</Filter>
+    </Image>
+    <Image Include="resources\player\wall_climb\2.png">
+      <Filter>Game Resource Files\player\wall_climb</Filter>
+    </Image>
+    <Image Include="resources\player\wall_climb\3.png">
+      <Filter>Game Resource Files\player\wall_climb</Filter>
+    </Image>
+    <Image Include="resources\player\wall_climb\4.png">
+      <Filter>Game Resource Files\player\wall_climb</Filter>
+    </Image>
+    <Image Include="resources\player\wall_climb\5.png">
+      <Filter>Game Resource Files\player\wall_climb</Filter>
+    </Image>
+    <Image Include="resources\player\wall_climb\6.png">
+      <Filter>Game Resource Files\player\wall_climb</Filter>
+    </Image>
+    <Image Include="resources\player\wall_grab\1.png">
+      <Filter>Game Resource Files\player\wall_grab</Filter>
+    </Image>
+    <Image Include="resources\player\wall_slide\1.png">
+      <Filter>Game Resource Files\player\wall_slide</Filter>
+    </Image>
+    <Image Include="resources\tiles\crystal.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\crystalold.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\finishline.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\frostcrystal1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\frostcrystal2.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\frostcrystal3.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndbottom1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndbottom2.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndbottom3.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndbottom4.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndbottomleft1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndbottomright1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndexample.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndinnerbottomleft.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndinnerbottomright.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndinnertopleft.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndinnertopright.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndleft1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndleft2.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndleft3.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndleft4.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid10.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid2.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid3.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid4.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid5.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid6.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid7.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid8.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndmid9.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndplatform1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndplatform2.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndplatform3.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndplatformleft.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndplatformright.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndright1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndright2.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndright3.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndright4.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndsingle1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndsingle2.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndsingle3.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtop1.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtop2.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtop3.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtop4.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtopleft.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtopright.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtowerbottom.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtowermid.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtowertop.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtwrbtwndown.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtwrbtwnleft.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtwrbtwnright.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtwrbtwnup.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\gndtwronplatform.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\ground.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\spikecrystals.png">
+      <Filter>Game Resource Files\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_1.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_2.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_3.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_4.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_5.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_6.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_7.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_8.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tiles\tiles\tile_9.png">
+      <Filter>Game Resource Files\tiles\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\crystal.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\crystalold.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\frostcrystal1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\frostcrystal2.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\frostcrystal3.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndbottom1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndbottom2.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndbottom3.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndbottom4.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndbottomleft1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndbottomright1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndexample.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndinnerbottomleft.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndinnerbottomright.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndinnertopleft.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndinnertopright.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndleft1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndleft2.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndleft3.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndleft4.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid10.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid2.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid3.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid4.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid5.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid6.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid7.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid8.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndmid9.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndplatform1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndplatform2.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndplatform3.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndplatformleft.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndplatformright.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndright1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndright2.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndright3.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndright4.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndsingle1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndsingle2.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndsingle3.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtop1.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtop2.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtop3.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtop4.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtopleft.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtopright.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtowerbottom.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtowermid.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtowertop.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtwrbtwndown.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtwrbtwnleft.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtwrbtwnright.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtwrbtwnup.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\gndtwronplatform.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\ground.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\spikecrystals.png">
+      <Filter>Game Resource Files\tilesarchive</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_1.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_2.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_3.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_4.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_5.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_6.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_7.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_8.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\tilesarchive\tiles\tile_9.png">
+      <Filter>Game Resource Files\tilesarchive\tiles</Filter>
+    </Image>
+    <Image Include="resources\wabbit_alpha.png">
+      <Filter>Game Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

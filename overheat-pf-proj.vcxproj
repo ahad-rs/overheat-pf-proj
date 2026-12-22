@@ -1,0 +1,556 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|ARM64">
+      <Configuration>Debug</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|ARM64">
+      <Configuration>Release</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{6EFBAAFB-5AF4-C94D-8326-AFD26F7EA959}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>overheat-pf-proj</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WindowsSDKDesktopARM64Support>true</WindowsSDKDesktopARM64Support>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <WindowsSDKDesktopARM64Support>true</WindowsSDKDesktopARM64Support>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Debug\</OutDir>
+    <IntDir>$(ProjectDir)obj\x64\Debug\overheat-pf-proj\</IntDir>
+    <TargetName>overheat-pf-proj</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Debug\</OutDir>
+    <IntDir>$(ProjectDir)obj\x86\Debug\overheat-pf-proj\</IntDir>
+    <TargetName>overheat-pf-proj</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Debug\</OutDir>
+    <IntDir>$(ProjectDir)obj\ARM64\Debug\overheat-pf-proj\</IntDir>
+    <TargetName>overheat-pf-proj</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Release\</OutDir>
+    <IntDir>$(ProjectDir)obj\x64\Release\overheat-pf-proj\</IntDir>
+    <TargetName>overheat-pf-proj</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Release\</OutDir>
+    <IntDir>$(ProjectDir)obj\x86\Release\overheat-pf-proj\</IntDir>
+    <TargetName>overheat-pf-proj</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Release\</OutDir>
+    <IntDir>$(ProjectDir)obj\ARM64\Release\overheat-pf-proj\</IntDir>
+    <TargetName>overheat-pf-proj</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;include;c:\raylib\raylib\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="src\art.h" />
+    <ClInclude Include="src\audio.h" />
+    <ClInclude Include="src\fx.h" />
+    <ClInclude Include="src\game.h" />
+    <ClInclude Include="src\level.h" />
+    <ClInclude Include="src\menus.h" />
+    <ClInclude Include="src\player.h" />
+    <ClInclude Include="src\render.h" />
+    <ClInclude Include="src\resource_dir.h" />
+    <ClInclude Include="src\water.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\art.c" />
+    <ClCompile Include="src\audio.c" />
+    <ClCompile Include="src\fx.c" />
+    <ClCompile Include="src\level.c" />
+    <ClCompile Include="src\main.c" />
+    <ClCompile Include="src\menus.c" />
+    <ClCompile Include="src\player.c" />
+    <ClCompile Include="src\render.c" />
+    <ClCompile Include="src\water.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="resources\audio\death.wav" />
+    <None Include="resources\audio\jump.wav" />
+    <None Include="resources\fx\testcolors - Copy.aseprite" />
+    <None Include="resources\fx\testcolors.aseprite" />
+    <None Include="resources\levels\01_Level_0.txt" />
+    <None Include="resources\levels\02_Level_1.txt" />
+    <None Include="resources\levels\03_Level_2.txt" />
+    <None Include="resources\levels\levels.txt" />
+    <None Include="resources\levels\world.ldtk" />
+    <None Include="resources\shaders\ghost.fs" />
+    <None Include="resources\shaders\ripple.fs" />
+    <None Include="resources\shaders\white.fs" />
+    <None Include="resources\tiles\crystal.ase" />
+    <None Include="resources\tiles\finishline.ase" />
+    <None Include="resources\tiles\frostcrystal.aseprite" />
+    <None Include="resources\tiles\tiles.zip" />
+    <None Include="resources\tilesarchive\frostcrystal.aseprite" />
+    <None Include="resources\tilesarchive\tiles.zip" />
+    <None Include="src\icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\application.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\bomb\bombbluesmall.png" />
+    <Image Include="resources\bomb\bombredsmall.png" />
+    <Image Include="resources\explosion\explosion_0.png" />
+    <Image Include="resources\explosion\explosion_1.png" />
+    <Image Include="resources\explosion\explosion_2.png" />
+    <Image Include="resources\explosion\explosion_3.png" />
+    <Image Include="resources\explosion\explosion_4.png" />
+    <Image Include="resources\explosion\explosion_5.png" />
+    <Image Include="resources\explosion\explosion_6.png" />
+    <Image Include="resources\explosion\explosion_7.png" />
+    <Image Include="resources\explosion\explosion_8.png" />
+    <Image Include="resources\fx\dust1.png" />
+    <Image Include="resources\fx\dust2.png" />
+    <Image Include="resources\fx\dust3.png" />
+    <Image Include="resources\fx\speedring.png" />
+    <Image Include="resources\fx\waterbubble.png" />
+    <Image Include="resources\fx\watersplash1.png" />
+    <Image Include="resources\fx\watersplash2.png" />
+    <Image Include="resources\fx\watersplash3.png" />
+    <Image Include="resources\player\bomb_dive\1.png" />
+    <Image Include="resources\player\bomb_dive\2.png" />
+    <Image Include="resources\player\bomb_dive\3.png" />
+    <Image Include="resources\player\burst\1.png" />
+    <Image Include="resources\player\burst\2.png" />
+    <Image Include="resources\player\burst\3.png" />
+    <Image Include="resources\player\crouch\1.png" />
+    <Image Include="resources\player\fall\1.png" />
+    <Image Include="resources\player\idle\1.png" />
+    <Image Include="resources\player\jump\1.png" />
+    <Image Include="resources\player\jump\2.png" />
+    <Image Include="resources\player\jump\3.png" />
+    <Image Include="resources\player\jump\4.png" />
+    <Image Include="resources\player\jump\5.png" />
+    <Image Include="resources\player\jump\6.png" />
+    <Image Include="resources\player\run\1.png" />
+    <Image Include="resources\player\run\10.png" />
+    <Image Include="resources\player\run\11.png" />
+    <Image Include="resources\player\run\12.png" />
+    <Image Include="resources\player\run\2.png" />
+    <Image Include="resources\player\run\3.png" />
+    <Image Include="resources\player\run\4.png" />
+    <Image Include="resources\player\run\5.png" />
+    <Image Include="resources\player\run\6.png" />
+    <Image Include="resources\player\run\7.png" />
+    <Image Include="resources\player\run\8.png" />
+    <Image Include="resources\player\run\9.png" />
+    <Image Include="resources\player\throw_ground\1.png" />
+    <Image Include="resources\player\throw_ground\2.png" />
+    <Image Include="resources\player\throw_ground\3.png" />
+    <Image Include="resources\player\throw_ground\4.png" />
+    <Image Include="resources\player\throw_ground\5.png" />
+    <Image Include="resources\player\throw_ground\6.png" />
+    <Image Include="resources\player\wall_climb\1.png" />
+    <Image Include="resources\player\wall_climb\2.png" />
+    <Image Include="resources\player\wall_climb\3.png" />
+    <Image Include="resources\player\wall_climb\4.png" />
+    <Image Include="resources\player\wall_climb\5.png" />
+    <Image Include="resources\player\wall_climb\6.png" />
+    <Image Include="resources\player\wall_grab\1.png" />
+    <Image Include="resources\player\wall_slide\1.png" />
+    <Image Include="resources\tiles\crystal.png" />
+    <Image Include="resources\tiles\crystalold.png" />
+    <Image Include="resources\tiles\finishline.png" />
+    <Image Include="resources\tiles\frostcrystal1.png" />
+    <Image Include="resources\tiles\frostcrystal2.png" />
+    <Image Include="resources\tiles\frostcrystal3.png" />
+    <Image Include="resources\tiles\gndbottom1.png" />
+    <Image Include="resources\tiles\gndbottom2.png" />
+    <Image Include="resources\tiles\gndbottom3.png" />
+    <Image Include="resources\tiles\gndbottom4.png" />
+    <Image Include="resources\tiles\gndbottomleft1.png" />
+    <Image Include="resources\tiles\gndbottomright1.png" />
+    <Image Include="resources\tiles\gndexample.png" />
+    <Image Include="resources\tiles\gndinnerbottomleft.png" />
+    <Image Include="resources\tiles\gndinnerbottomright.png" />
+    <Image Include="resources\tiles\gndinnertopleft.png" />
+    <Image Include="resources\tiles\gndinnertopright.png" />
+    <Image Include="resources\tiles\gndleft1.png" />
+    <Image Include="resources\tiles\gndleft2.png" />
+    <Image Include="resources\tiles\gndleft3.png" />
+    <Image Include="resources\tiles\gndleft4.png" />
+    <Image Include="resources\tiles\gndmid1.png" />
+    <Image Include="resources\tiles\gndmid10.png" />
+    <Image Include="resources\tiles\gndmid2.png" />
+    <Image Include="resources\tiles\gndmid3.png" />
+    <Image Include="resources\tiles\gndmid4.png" />
+    <Image Include="resources\tiles\gndmid5.png" />
+    <Image Include="resources\tiles\gndmid6.png" />
+    <Image Include="resources\tiles\gndmid7.png" />
+    <Image Include="resources\tiles\gndmid8.png" />
+    <Image Include="resources\tiles\gndmid9.png" />
+    <Image Include="resources\tiles\gndplatform1.png" />
+    <Image Include="resources\tiles\gndplatform2.png" />
+    <Image Include="resources\tiles\gndplatform3.png" />
+    <Image Include="resources\tiles\gndplatformleft.png" />
+    <Image Include="resources\tiles\gndplatformright.png" />
+    <Image Include="resources\tiles\gndright1.png" />
+    <Image Include="resources\tiles\gndright2.png" />
+    <Image Include="resources\tiles\gndright3.png" />
+    <Image Include="resources\tiles\gndright4.png" />
+    <Image Include="resources\tiles\gndsingle1.png" />
+    <Image Include="resources\tiles\gndsingle2.png" />
+    <Image Include="resources\tiles\gndsingle3.png" />
+    <Image Include="resources\tiles\gndtop1.png" />
+    <Image Include="resources\tiles\gndtop2.png" />
+    <Image Include="resources\tiles\gndtop3.png" />
+    <Image Include="resources\tiles\gndtop4.png" />
+    <Image Include="resources\tiles\gndtopleft.png" />
+    <Image Include="resources\tiles\gndtopright.png" />
+    <Image Include="resources\tiles\gndtowerbottom.png" />
+    <Image Include="resources\tiles\gndtowermid.png" />
+    <Image Include="resources\tiles\gndtowertop.png" />
+    <Image Include="resources\tiles\gndtwrbtwndown.png" />
+    <Image Include="resources\tiles\gndtwrbtwnleft.png" />
+    <Image Include="resources\tiles\gndtwrbtwnright.png" />
+    <Image Include="resources\tiles\gndtwrbtwnup.png" />
+    <Image Include="resources\tiles\gndtwronplatform.png" />
+    <Image Include="resources\tiles\ground.png" />
+    <Image Include="resources\tiles\spikecrystals.png" />
+    <Image Include="resources\tiles\tiles\tile_1.png" />
+    <Image Include="resources\tiles\tiles\tile_2.png" />
+    <Image Include="resources\tiles\tiles\tile_3.png" />
+    <Image Include="resources\tiles\tiles\tile_4.png" />
+    <Image Include="resources\tiles\tiles\tile_5.png" />
+    <Image Include="resources\tiles\tiles\tile_6.png" />
+    <Image Include="resources\tiles\tiles\tile_7.png" />
+    <Image Include="resources\tiles\tiles\tile_8.png" />
+    <Image Include="resources\tiles\tiles\tile_9.png" />
+    <Image Include="resources\tilesarchive\crystal.png" />
+    <Image Include="resources\tilesarchive\crystalold.png" />
+    <Image Include="resources\tilesarchive\frostcrystal1.png" />
+    <Image Include="resources\tilesarchive\frostcrystal2.png" />
+    <Image Include="resources\tilesarchive\frostcrystal3.png" />
+    <Image Include="resources\tilesarchive\gndbottom1.png" />
+    <Image Include="resources\tilesarchive\gndbottom2.png" />
+    <Image Include="resources\tilesarchive\gndbottom3.png" />
+    <Image Include="resources\tilesarchive\gndbottom4.png" />
+    <Image Include="resources\tilesarchive\gndbottomleft1.png" />
+    <Image Include="resources\tilesarchive\gndbottomright1.png" />
+    <Image Include="resources\tilesarchive\gndexample.png" />
+    <Image Include="resources\tilesarchive\gndinnerbottomleft.png" />
+    <Image Include="resources\tilesarchive\gndinnerbottomright.png" />
+    <Image Include="resources\tilesarchive\gndinnertopleft.png" />
+    <Image Include="resources\tilesarchive\gndinnertopright.png" />
+    <Image Include="resources\tilesarchive\gndleft1.png" />
+    <Image Include="resources\tilesarchive\gndleft2.png" />
+    <Image Include="resources\tilesarchive\gndleft3.png" />
+    <Image Include="resources\tilesarchive\gndleft4.png" />
+    <Image Include="resources\tilesarchive\gndmid1.png" />
+    <Image Include="resources\tilesarchive\gndmid10.png" />
+    <Image Include="resources\tilesarchive\gndmid2.png" />
+    <Image Include="resources\tilesarchive\gndmid3.png" />
+    <Image Include="resources\tilesarchive\gndmid4.png" />
+    <Image Include="resources\tilesarchive\gndmid5.png" />
+    <Image Include="resources\tilesarchive\gndmid6.png" />
+    <Image Include="resources\tilesarchive\gndmid7.png" />
+    <Image Include="resources\tilesarchive\gndmid8.png" />
+    <Image Include="resources\tilesarchive\gndmid9.png" />
+    <Image Include="resources\tilesarchive\gndplatform1.png" />
+    <Image Include="resources\tilesarchive\gndplatform2.png" />
+    <Image Include="resources\tilesarchive\gndplatform3.png" />
+    <Image Include="resources\tilesarchive\gndplatformleft.png" />
+    <Image Include="resources\tilesarchive\gndplatformright.png" />
+    <Image Include="resources\tilesarchive\gndright1.png" />
+    <Image Include="resources\tilesarchive\gndright2.png" />
+    <Image Include="resources\tilesarchive\gndright3.png" />
+    <Image Include="resources\tilesarchive\gndright4.png" />
+    <Image Include="resources\tilesarchive\gndsingle1.png" />
+    <Image Include="resources\tilesarchive\gndsingle2.png" />
+    <Image Include="resources\tilesarchive\gndsingle3.png" />
+    <Image Include="resources\tilesarchive\gndtop1.png" />
+    <Image Include="resources\tilesarchive\gndtop2.png" />
+    <Image Include="resources\tilesarchive\gndtop3.png" />
+    <Image Include="resources\tilesarchive\gndtop4.png" />
+    <Image Include="resources\tilesarchive\gndtopleft.png" />
+    <Image Include="resources\tilesarchive\gndtopright.png" />
+    <Image Include="resources\tilesarchive\gndtowerbottom.png" />
+    <Image Include="resources\tilesarchive\gndtowermid.png" />
+    <Image Include="resources\tilesarchive\gndtowertop.png" />
+    <Image Include="resources\tilesarchive\gndtwrbtwndown.png" />
+    <Image Include="resources\tilesarchive\gndtwrbtwnleft.png" />
+    <Image Include="resources\tilesarchive\gndtwrbtwnright.png" />
+    <Image Include="resources\tilesarchive\gndtwrbtwnup.png" />
+    <Image Include="resources\tilesarchive\gndtwronplatform.png" />
+    <Image Include="resources\tilesarchive\ground.png" />
+    <Image Include="resources\tilesarchive\spikecrystals.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_1.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_2.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_3.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_4.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_5.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_6.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_7.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_8.png" />
+    <Image Include="resources\tilesarchive\tiles\tile_9.png" />
+    <Image Include="resources\wabbit_alpha.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="raylib.vcxproj">
+      <Project>{8898EA18-743A-15EF-5DF5-284349369C3F}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
